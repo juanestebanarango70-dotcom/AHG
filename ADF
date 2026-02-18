@@ -1,0 +1,98 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Flujo Planeacion Financiera Gestion Inversiones">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1">
+      <root>
+
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- INICIO -->
+        <mxCell id="2" value="Inicio" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4" vertex="1" parent="1">
+          <mxGeometry x="400" y="20" width="120" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- ENTRADAS -->
+        <mxCell id="3" value="Recepción de proyecciones&#10;- Ventas&#10;- Costos" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc" vertex="1" parent="1">
+          <mxGeometry x="350" y="110" width="220" height="70" as="geometry"/>
+        </mxCell>
+
+        <!-- PRESUPUESTO -->
+        <mxCell id="4" value="Elaboración del presupuesto" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc" vertex="1" parent="1">
+          <mxGeometry x="350" y="200" width="220" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- FLUJO CAJA -->
+        <mxCell id="5" value="Proyección de flujo de caja" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc" vertex="1" parent="1">
+          <mxGeometry x="350" y="280" width="220" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- ANALISIS INVERSION -->
+        <mxCell id="6" value="Evaluación de proyectos de inversión&#10(CAPEX, VAN, TIR)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc" vertex="1" parent="1">
+          <mxGeometry x="350" y="360" width="220" height="70" as="geometry"/>
+        </mxCell>
+
+        <!-- DECISION VIABILIDAD -->
+        <mxCell id="7" value="¿Proyecto viable?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc" vertex="1" parent="1">
+          <mxGeometry x="370" y="450" width="180" height="80" as="geometry"/>
+        </mxCell>
+
+        <!-- ASIGNACION CAPITAL -->
+        <mxCell id="8" value="Asignación de capital e implementación" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc" vertex="1" parent="1">
+          <mxGeometry x="350" y="550" width="220" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- CONTROL GASTOS -->
+        <mxCell id="9" value="Control de gastos y seguimiento financiero" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc" vertex="1" parent="1">
+          <mxGeometry x="350" y="630" width="220" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- INDICADORES -->
+        <mxCell id="10" value="Evaluación indicadores&#10- EBITDA&#10- Margen Neto&#10- ROI" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc" vertex="1" parent="1">
+          <mxGeometry x="350" y="710" width="220" height="80" as="geometry"/>
+        </mxCell>
+
+        <!-- DECISION INDICADORES -->
+        <mxCell id="11" value="¿Cumple indicadores?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc" vertex="1" parent="1">
+          <mxGeometry x="370" y="810" width="180" height="80" as="geometry"/>
+        </mxCell>
+
+        <!-- AJUSTES -->
+        <mxCell id="12" value="Ajustes financieros y control de gastos" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc" vertex="1" parent="1">
+          <mxGeometry x="120" y="820" width="200" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- SALIDAS -->
+        <mxCell id="13" value="Generación de reportes financieros&#10Presupuesto aprobado" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4" vertex="1" parent="1">
+          <mxGeometry x="350" y="920" width="220" height="70" as="geometry"/>
+        </mxCell>
+
+        <!-- FIN -->
+        <mxCell id="14" value="Fin" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4" vertex="1" parent="1">
+          <mxGeometry x="400" y="1010" width="120" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- CONEXIONES -->
+
+        <mxCell id="20" style="endArrow=block" edge="1" parent="1" source="2" target="3"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="21" style="endArrow=block" edge="1" parent="1" source="3" target="4"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="22" style="endArrow=block" edge="1" parent="1" source="4" target="5"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="23" style="endArrow=block" edge="1" parent="1" source="5" target="6"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="24" style="endArrow=block" edge="1" parent="1" source="6" target="7"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell id="25" value="Sí" style="endArrow=block" edge="1" parent="1" source="7" target="8"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="26" value="No" style="endArrow=block" edge="1" parent="1" source="7" target="4"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell id="27" style="endArrow=block" edge="1" parent="1" source="8" target="9"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="28" style="endArrow=block" edge="1" parent="1" source="9" target="10"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="29" style="endArrow=block" edge="1" parent="1" source="10" target="11"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell id="30" value="No" style="endArrow=block" edge="1" parent="1" source="11" target="12"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="31" style="endArrow=block" edge="1" parent="1" source="12" target="4"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell id="32" value="Sí" style="endArrow=block" edge="1" parent="1" source="11" target="13"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="33" style="endArrow=block" edge="1" parent="1" source="13" target="14"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
